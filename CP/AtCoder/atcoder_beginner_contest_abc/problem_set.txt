@@ -1,0 +1,14 @@
+ABC086A - Product → Verifica se o produto é par ou ímpar.
+https://atcoder.jp/contests/abc086/tasks/abc086_a
+
+ABC081A - Placing Marbles → Conta quantos 1 existem numa string de 3 caracteres.
+https://atcoder.jp/contests/abc081/tasks/abc081_a
+
+ABC083A - Libra → Soma dígitos e compara.
+https://atcoder.jp/contests/abc083/tasks/abc083_a
+
+ABC088A - Infinite Coins → Usa resto de divisão simples.
+https://atcoder.jp/contests/abc088/tasks/abc088_a
+
+ABC049A - Daydream → Verifica se uma letra é vogal.
+https://atcoder.jp/contests/abc049/tasks/abc049_a
